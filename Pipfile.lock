@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "37517f42b8d367f3713f1f86d13e590af50d34cdaea95b99f01f5bfeb499fbfd"
+            "sha256": "9402e535a2356bf1585e5cb746c747385c7d0a9e30a88c8b7d470349a74c3759"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -963,12 +963,12 @@
         },
         "python-kasa": {
             "hashes": [
-                "sha256:378e6bb923690cda5cf1e9d33d4d4094c21a6e337614fd29a0f2d4af40da23e4",
-                "sha256:58e0ad5c5b71e60c2b58f3a5a17bd9b9427b8947ec72aecb96edaaa6a78d84ad"
+                "sha256:26d97e6ff2491ff299a19064155729c21949169ce0487d77c8b5d7965de4d92a",
+                "sha256:d34586842ccd82b90ec88539027f8e42c0c1a04c51b811d8493298af4385c2e1"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.11' and python_version < '4.0'",
-            "version": "==0.11.0.1"
+            "version": "==0.13.0"
         },
         "reactivex": {
             "hashes": [
