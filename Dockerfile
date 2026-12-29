@@ -1,4 +1,4 @@
-FROM python:3.13-alpine AS dependencies
+FROM python:3.15-alpine AS dependencies
 
 RUN apk add --no-cache build-base cargo libffi-dev openssl-dev pkgconf
 RUN pip install --no-cache-dir pipenv
@@ -8,7 +8,7 @@ COPY Pipfile* .
 RUN pipenv requirements > requirements.txt \
     && pip install --no-cache-dir --ignore-installed --prefix=/install -r requirements.txt
 
-FROM python:3.13-alpine
+FROM python:3.15-alpine
 
 RUN apk add --no-cache tini libffi libgcc openssl \
     && adduser -D python
