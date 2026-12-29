@@ -108,7 +108,7 @@ jobs:
         
       - name: Build & Push Base Image
         id: docker-build
-        uses: docker/build-push-action@v2
+        uses: docker/build-push-action@v7
         with:
           builder: ${{ steps.buildx.outputs.name }}
           context: ./
