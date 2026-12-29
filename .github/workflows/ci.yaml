@@ -93,7 +93,7 @@ jobs:
           
       - name: Set up QEMU
         id: setup-qemu
-        uses: docker/setup-qemu-action@v1
+        uses: docker/setup-qemu-action@v4
 
       - name: Set up Docker Buildx
         id: setup-buildx
